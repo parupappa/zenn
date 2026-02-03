@@ -4,6 +4,7 @@ emoji: "⚙️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ['Datadog', 'GPU', 'オブザーバビリティ']
 published: true
+publication_name: datadog
 ---
 こんにちは！
 Datadog Advent Calendar 2025 の 12/15 担当の [@866mfs](https://x.com/866mfs)です。
