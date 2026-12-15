@@ -246,7 +246,7 @@ https://cloud.google.com/blog/products/networking/introducing-cloud-service-mesh
 - ちょっと前にアナウンスがありましたが、`Anthos Service Mesh`と`Traffic Director` が１つのプロダクトに統合され、横断的な管理や制御を行っていくことが容易になるようです。
 - GKEがメインでしたが将来的にはCloud Runもサービスメッシュの中に入れられるようになるとのことです
 
-![alt text](</images/google-next-recap-gke/Cloud Service Mesh Part 1.png>)
+![alt text](/images/google-next-recap-gke/cloud-service-mesh-part1.png)
 
 - Cloud Service Mesh についてはこちらがとても参考になるのでぜひぜひ🙋‍♂️
 

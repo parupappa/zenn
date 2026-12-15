@@ -1,0 +1,11 @@
+// Zenn の記法と衝突する markdownlint ルールを無効化
+{
+  "default": true,
+  "MD013": false, // 行の長さ
+  "MD022": false, // 見出し前後の空行
+  "MD025": false, // H1 は 1 つ (Zenn はタイトルが Front Matter なので本文で # を使う)
+  "MD032": false, // リスト前後の空行
+  "MD033": false, // インライン HTML (<br> など)
+  "MD034": false, // 裸の URL (Zenn ではリンクカードとして埋め込まれる)
+  "MD041": false  // 1 行目を H1 にする
+}

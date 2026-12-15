@@ -32,7 +32,7 @@ https://zenn.dev/yokoo_an209/articles/external-secret-operator
 ## Step1 : Secret Manager に secret を作成
 Secret Manager に、`test-secret`という key で`hogehoge` という value を設定します
 
-![alt text](</images/new-workload-identity-federation-for-gke/screenshot.png>)
+![alt text](/images/new-workload-identity-federation-for-gke/screenshot.png)
 
 ## Step2 : ESO 展開
 GKE の Workload Identity連携を有効にする（Autopilot モードだとデフォルトで有効になっています。）
